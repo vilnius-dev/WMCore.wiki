@@ -1,10 +1,20 @@
-### # Python2 to 3 transition  
+# Python2 to 3 transition  
 
 At this page Python2 to 3 transition will be documented.
+Logs of code conversion structured in the following order:
 
-Procedure with [/Utils/ExtendedUnitTestCase.py](https://github.com/dmwm/WMCore/blob/master/src/python/Utils/ExtendedUnitTestCase.py) :
+**Folder path in repository** (link to specific folder) | File name
 
-example:
+    # python2
+    Original Python2 code
+
+    # python3
+    Converted code to Python3
+
+***
+
+
+[src/python/Utils](https://github.com/dmwm/WMCore/tree/master/src/python/Utils) | ExtendedUnitTestCase.py
 
     # python2
     rdict = {}
