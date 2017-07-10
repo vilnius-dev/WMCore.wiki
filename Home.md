@@ -1,8 +1,8 @@
-### Python2 to Python3 conversion
+# Python2 to Python3 conversion
 
- Python2 to Python3 migration for CMS DMWM stack
-Supervisor: V. Kuznetsov, E. Vaandering
-Description: CMS collaboration is looking for a student to complete ongoing
+### Python2 to Python3 migration for CMS DMWM stack
+
+**Description:** CMS collaboration is looking for a student to complete ongoing
 effort to migrate DMWM (Data Management and Workflow Management) stack from
 python2 to python3. The DMWM stack consists of about 200K lines of code along
 with about 100 external python packages. A qualified candidate will involve of
@@ -37,10 +37,15 @@ If Jenkins unit tests fails we may rerun failed tests
 in a docker container [4]
 
 [1] https://twiki.cern.ch/twiki/bin/view/CMS/DMWMTutModernPython
+
 [2] https://github.com/dmwm/WMCore/pull/7688
+
 [3] CERN VM setup
     https://cms-http-group.web.cern.ch/cms-http-group/tutorials/environ/vm-setup.html
+
 [4] docker container setup
     https://github.com/dmwm/WMCore/wiki/Setup-wmcore-unittest
+
 [5] http://python-future.org/futurize.html#stage-2-py3-style-code-with-wrappers-for-py2
+
 [6] jenkins: https://github.com/dmwm/WMCore/wiki/Understanding-Jenkins
