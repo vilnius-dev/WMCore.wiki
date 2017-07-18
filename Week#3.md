@@ -1,4 +1,4 @@
-VM issues solved: different images were used:
+VM issues solved independently: different options were used:
 
 '$home' directory and workspace extended have been extended:
 https://resources.web.cern.ch/resources/Manage/AFS/Settings.aspx?login=rtulinov
