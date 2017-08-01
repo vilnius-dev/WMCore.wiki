@@ -1,4 +1,4 @@
-vilnius-dev added to dmwm list of contributors. Now PRs will be tested automatically.
+vilnius-dev added to dmwm list of contributor, so PRs will be tested automatically.
 
 futurize stage1 applied to whole WMCore package, but there was nothing to change.
 
